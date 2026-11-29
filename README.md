@@ -4,15 +4,15 @@ Website tiện ích: **Website quản lý công việc / to-do list** (sử dụ
 
 Yêu cầu:
 - Mô tả các trang cần có:
-  - [ ] Trang chủ (Home).
+  - [x] Trang chủ (Home).
   - [ ] Trang sản phẩm/dịch vụ (nếu có). Mỗi SV upload tối thiểu 5 sảnphẩm. Thông tin sản phẩm có thể lưu localStorage.
-  - [ ] Trang liên hệ, giới thiệu
-  - [ ] Đăng ký, đăng nhập, đổi mật khẩu, góp ý
+  - [x] Trang liên hệ, giới thiệu
+  - [x] Đăng ký, đăng nhập, đổi mật khẩu, góp ý
   - [ ] Hoặc các trang khác tương đương
 - Tính năng nổi bật:
-  - [ ] Responsive design.
-  - [ ] Hiệu ứng động (Animation).
-  - [ ] Tương tác người dùng.
+  - [x] Responsive design.
+  - [x] Hiệu ứng động (Animation).
+  - [x] Tương tác người dùng.
 
 ### Công nghệ sử dụng
 - HTML5
@@ -22,3 +22,6 @@ Yêu cầu:
 - jQuery
 
 ### Ảnh
+| ![](/images/index.png) | ![](/images/about.png) |
+| :---: | :---: |
+| ![](/images/contact.png) | ![](/images/login.png) |
