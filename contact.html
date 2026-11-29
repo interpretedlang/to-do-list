@@ -1,0 +1,220 @@
+<!doctype html>
+
+<html lang="en">
+  <!-- Document head -->
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta
+      content="Liên hệ với TodoList và gửi góp ý về trải nghiệm quản lý công việc."
+      name="description"
+    />
+    <title>Liên hệ — TodoList</title>
+    <link href="images/todolist-icon.svg" rel="icon" type="image/svg+xml" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link href="css/style.css" rel="stylesheet" />
+    <link href="css/responsive.css" rel="stylesheet" />
+  </head>
+  <!-- Page body -->
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light app-navbar sticky-top">
+      <div class="container">
+        <a class="navbar-brand brand-lockup" href="index.html"
+          ><span class="brand-mark"><i class="bi bi-check2"></i></span
+          ><span>TodoList</span></a
+        ><button
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Mở hoặc thu gọn thanh điều hướng"
+          class="navbar-toggler"
+          data-bs-target="#mainNav"
+          data-bs-toggle="collapse"
+          type="button"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Tổng quan</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">Giới thiệu</a>
+            </li>
+            <li class="nav-item">
+              <a aria-current="page" class="nav-link active" href="contact.html"
+                >Liên hệ</a
+              >
+            </li>
+          </ul>
+          <div class="nav-account" id="authNav">
+            <a class="btn btn-link nav-login" href="login.html">Đăng nhập</a
+            ><a class="btn btn-primary btn-sm px-3" href="register.html">
+              Tạo tài khoản</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- Contact content -->
+    <main class="container inner-page-wrap">
+      <section class="text-center page-intro reveal-up">
+        <h1 class="inner-title">Liên hệ</h1>
+        <p class="inner-lead mx-auto">
+          Bạn có câu hỏi, ý tưởng hay góp ý? Hãy gửi lời nhắn!
+        </p>
+      </section>
+      <section class="row g-4 contact-layout">
+        <div class="col-lg-5 reveal-up">
+          <div class="contact-info-card">
+            <div class="contact-orb"></div>
+            <h2>THÔNG TIN LIÊN HỆ</h2>
+            <div class="contact-detail">
+              <span><i class="bi bi-envelope"></i></span>
+              <div>
+                <small>ĐỊA CHỈ EMAIL</small><strong>email@example.com</strong>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <span><i class="bi bi-clock"></i></span>
+              <div>
+                <small>THỜI GIAN PHẢN HỒI</small
+                ><strong>Thông thường trong 1-2 ngày làm việc.</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7 reveal-up">
+          <div class="panel contact-form-panel">
+            <h2 class="section-title">Gửi lời nhắn</h2>
+            <p class="text-muted mb-4">
+              Các trường có dấu * là thông tin bắt buộc.
+            </p>
+            <form id="contactForm" novalidate="">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="contactName">Họ và tên *</label
+                  ><input
+                    class="form-control"
+                    id="contactName"
+                    maxlength="70"
+                    name="name"
+                    placeholder="Nguyễn Văn An"
+                    required=""
+                    type="text"
+                  />
+                  <div class="invalid-feedback">Vui lòng nhập họ tên.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="contactEmail"
+                    >Địa chỉ email *</label
+                  ><input
+                    class="form-control"
+                    id="contactEmail"
+                    maxlength="120"
+                    name="email"
+                    placeholder="email@example.com"
+                    required=""
+                    type="email"
+                  />
+                  <div class="invalid-feedback">
+                    Vui lòng nhập địa chỉ email hợp lệ.
+                  </div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="contactSubject">Chủ đề *</label
+                  ><input
+                    class="form-control"
+                    id="contactSubject"
+                    maxlength="100"
+                    name="subject"
+                    placeholder="Bạn muốn trao đổi về nội dung gì?"
+                    required=""
+                    type="text"
+                  />
+                  <div class="invalid-feedback">Vui lòng nhập chủ đề.</div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="contactMessage"
+                    >Nội dung *</label
+                  ><textarea
+                    class="form-control"
+                    id="contactMessage"
+                    maxlength="1000"
+                    minlength="10"
+                    name="message"
+                    placeholder="Nhập nội dung góp ý tại đây..."
+                    required=""
+                    rows="5"
+                  ></textarea>
+                  <div class="invalid-feedback">
+                    Vui lòng nhập ít nhất 10 ký tự.
+                  </div>
+                </div>
+                <div
+                  class="col-12 d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3 mt-4"
+                >
+                  <button class="btn btn-primary px-4" type="submit">
+                    Gửi góp ý <i class="bi bi-send ms-2"></i>
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer class="app-footer">
+      <div
+        class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2"
+      >
+        <a class="brand-lockup footer-brand" href="index.html"
+          ><span class="brand-mark"><i class="bi bi-check2"></i></span
+          ><span>TodoList</span></a
+        >
+        <p class="mb-0">
+          https://www.hcmue.io.vn/courses/comp1802/final-project
+        </p>
+        <div class="footer-links">
+          <a href="about.html">Giới thiệu</a><a href="contact.html">Liên hệ</a>
+        </div>
+      </div>
+    </footer>
+    <!-- Toast -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+      <div
+        aria-atomic="true"
+        aria-live="polite"
+        class="toast app-toast"
+        id="appToast"
+        role="status"
+      >
+        <div class="d-flex">
+          <div class="toast-body">
+            <i class="bi bi-check-circle-fill me-2" id="toastIcon"></i
+            ><span id="toastMessage">Đã lưu thành công.</span>
+          </div>
+          <button
+            aria-label="Đóng"
+            class="btn-close me-3 m-auto"
+            data-bs-dismiss="toast"
+            type="button"
+          ></button>
+        </div>
+      </div>
+    </div>
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+  </body>
+</html>
