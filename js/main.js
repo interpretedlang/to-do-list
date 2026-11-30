@@ -113,10 +113,12 @@
   }
 
   function initRevealAnimation() {
-    document.querySelectorAll(".reveal-up").forEach((element, index) => {
-      element.style.animationDelay = `${Math.min(index * 45, 220)}ms`;
-    });
-  }
+		$(".reveal-up").each(function (index) {
+			const delay = Math.min(index * 45, 220);
+
+			$(this).css("animation-delay", `${delay}ms`);
+		});
+	}
 
   document.addEventListener("DOMContentLoaded", function () {
     setYear();
