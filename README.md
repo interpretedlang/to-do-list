@@ -15,11 +15,11 @@ Yêu cầu:
   - [x] Tương tác người dùng.
 
 ### Công nghệ sử dụng
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap 5
-- jQuery
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="15"/> HTML5
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="15"/> CSS3
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="15"/> JavaScript
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" width="15"/> Bootstrap 5
+- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jquery/jquery-original.svg" width="15"/> jQuery
 
 ### Ảnh
 | ![](/images/index.png) | ![](/images/about.png) |
